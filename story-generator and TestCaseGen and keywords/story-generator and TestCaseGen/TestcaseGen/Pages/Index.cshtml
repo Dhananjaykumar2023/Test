@@ -1,0 +1,25 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="row">
+    <div class="col">
+        <h1 class="display-4">Welcome to Test Scenario Generator</h1>
+    </div>
+</div>
+<div class="row">
+    <div class="col">
+        <form asp-page="Index" class="form" method="post" enctype="multipart/form-data">
+            <div class="form-group mb-3">
+                <label for="document">Upload Business Requirement Document</label>
+                <input type="file" name="UploadedDocument" class="form-control" />
+            </div>
+            <input type="submit" class="btn btn-primary" />
+        </form>
+    </div>
+    <div class="col">
+<pre>@Model.StoryContent</pre>
+    </div>
+</div>
